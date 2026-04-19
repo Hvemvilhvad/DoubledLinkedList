@@ -136,7 +136,7 @@ void LinkedList::Remove(ListElement* element) {
 		//removes the element
 		delete element;
 
-		//increases length
+		//decreases length
 		length--;
 	}
 }
@@ -150,7 +150,7 @@ void LinkedList::RemoveFirst() {
 	this->First->Previous = nullptr;
 	delete oldFirst;
 
-	//increases length
+	//decreases length
 	length--;
 }
 
@@ -163,7 +163,7 @@ void LinkedList::RemoveLast() {
 	this->Last->Next = nullptr;
 	delete oldLast;
 
-	//increases length
+	//decreases length
 	length--;
 }
 
