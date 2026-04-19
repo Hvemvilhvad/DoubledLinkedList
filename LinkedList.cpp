@@ -78,7 +78,7 @@ void LinkedList::AddBefore(ListElement* element, int addedItem) {
 		newElement->Next = element;
 		newElement->Previous = element->Previous;
 
-		//reassigns old neighbours
+		//updates neighbours' connections
 		element->Previous->Next = newElement;
 		element->Previous = newElement;
 
@@ -104,7 +104,7 @@ void LinkedList::AddAfter(ListElement* element, int addedItem) {
 		newElement->Next = element->Next;
 		newElement->Previous = element;
 
-		//assigns new neighbours
+		//updates neighbours' connections
 		element->Next->Previous = newElement;
 		element->Next = newElement;
 
