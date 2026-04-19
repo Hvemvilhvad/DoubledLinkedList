@@ -28,16 +28,16 @@ LinkedList::~LinkedList() {
 }
 
 /// <summary>
-/// Adds a new element as the first in the list.
+/// Adds a new element at the start of the list.
 /// </summary>
 /// <param name="item">The value of the new element</param>
 void LinkedList::AddFirst(int item) {
 	ListElement* ptr = new ListElement(item, this->First, nullptr);
 
-	// sets the Previous in the old First
+	// update 'Previous' for the old First
 	this->First->Previous = ptr;
 
-	// sets new First
+	// sets the new First
 	this->First = ptr;
 
 	//increases length
@@ -45,16 +45,16 @@ void LinkedList::AddFirst(int item) {
 }
 
 /// <summary>
-/// Adds a new element as the last in the list.
+/// Adds a new element at the end of the list.
 /// </summary>
 /// <param name="item">The value of the new element</param>
 void LinkedList::AddLast(int item) {
 	ListElement* ptr = new ListElement(item, nullptr, this->Last);
 
-	// sets the Next in the old Last
+	// Updates 'Next' for the old Last
 	this->Last->Next = ptr;
 
-	// sets new Last
+	// sets the new Last
 	this->Last = ptr;
 
 	//increases length
